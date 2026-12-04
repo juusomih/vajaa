@@ -1,5 +1,3 @@
-from main import enter_town
-
 def enter_forest(inventory: list):
     print("You enter the forest")
     print("A very big and angry troll appears front of you!")
@@ -17,4 +15,4 @@ def enter_forest(inventory: list):
         print("You escape back to village.")
         
 
-    enter_town(inventory)
+
