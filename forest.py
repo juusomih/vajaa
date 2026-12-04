@@ -1,5 +1,3 @@
-
-
 def enter_forest(inventory: list):
     print("You enter the forest")
     print("A very big and angry troll appears front of you!")
@@ -14,7 +12,4 @@ def enter_forest(inventory: list):
         else:
             print("You fight the troll and your ass is kicked!")
     else:
-        print("You escape back to village.")
-        
-
-   
+        print("You escape back to village.")   
