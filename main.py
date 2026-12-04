@@ -1,16 +1,26 @@
 #Haetaan enter_forest metodi forest.py tiedostosta
 from forest import enter_forest
 from shop import open_shop
+from cave import enter_cave
+inventory = []
 
-print("Welcome to play very very funny game")
-print("this is new branch")
-choice = input("Choose: ")
 
-if(choice == "1"):
-    enter_forest()
-elif(choice == "2"):
-    open_shop()
+def enter_town(inventory):
+    print("Olet nyt kylässä")
+    choice = input("Choose: ")
 
+    if(choice == "1"):
+        enter_forest(inventory)
+    elif(choice == "2"):
+        open_shop(inventory)
+    elif(choice == "3"):
+        enter_cave(inventory)
+
+
+
+
+if __name__ == "__main__":
+    enter_town(inventory)
     # Tee main.py:sta kylä, johon pääsee palaamaan kaupasta ja metsästä ja kylässä on mahdollisuus
     # tehdä uudestaan valinta seuraavasta toiminnosta
     # Tee lisäominaisuus, että voi mennä luolaan, mutta sinne mennäkseen tarvitsee kaupasta soihdun. 
