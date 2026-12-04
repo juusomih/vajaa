@@ -4,12 +4,18 @@ def enter_forest(inventory: list):
 
     choice = input("Do you want to fight? (yes/no):")
 
-    if(choice == "yes"):
-        if('sword' in inventory):
-            print('You fight the troll with the sword and win!')
-            inventory.append('Trolls eye')
-            print('You get a trolls eye.')
+    if('Trolls eye' not in inventory):    
+        if(choice == "yes"):
+            if('sword' in inventory):
+                print('You fight the troll with the sword and win!')
+                inventory.append('Trolls eye')
+                print('You get a trolls eye.')
+            else:
+                print("You fight the troll and your ass is kicked!")
         else:
-            print("You fight the troll and your ass is kicked!")
+            print("You escape back to village.")
     else:
-        print("You escape back to village.")   
+        print('You stroll the forest uninterupted because the troll is already dead')
+            
+
+   
