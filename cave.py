@@ -1,6 +1,6 @@
 
 
-def enter_cave():
+def enter_cave(inventory):
     print("You enter the cave")
     print("You have to choose left, right or middle path")
 
@@ -18,4 +18,5 @@ def enter_cave():
 
 
 if __name__ == "__main__":
-    enter_cave()
+    lista = []
+    enter_cave(lista)
