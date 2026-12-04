@@ -1,3 +1,4 @@
+from main.py import enter_town
 def open_shop(inventory):
     print("Welcome to the shop")
     print("1: Sword: 10 gold")
@@ -17,8 +18,8 @@ def open_shop(inventory):
         print("You bought a torch")
     else:
         print("You didn't by anything")
+        enter_town(inventory)
 
         # Tee lisäominaisuus, että miekan osto tallentuu muuttujaan
         ## Tee ominaisuus, että voi ostaa soihdun
-    return inventory
 
