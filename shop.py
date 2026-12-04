@@ -1,4 +1,4 @@
-from main import enter_town
+#from main import enter_town
 def open_shop(inventory):
     print("Welcome to the shop")
     print("1: Sword: 10 gold")
