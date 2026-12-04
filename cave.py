@@ -1,13 +1,13 @@
-from shop import open_shop
+
 
 def enter_cave():
     print("You enter the cave")
-    print("You have to choose left, right or middle")
+    print("You have to choose left, right or middle path")
 
     choice = input("Choose path: ")
 
     if choice == "left":
-        print("You encounter a giant spider and she eats you")
+        print("You encounter a giant spider and you get eaten")
     elif choice == "right":
         print("You find a chest with full of rubies")
         print("You leave the cave")
