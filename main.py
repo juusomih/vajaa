@@ -6,21 +6,26 @@ inventory = []
 
 
 def enter_town(inventory):
-    print("Olet nyt kylässä")
-    choice = input("Choose: ")
+    while True:
+        print("Olet nyt kylässä")
+        choice = input("Choose: ")
 
-    if(choice == "1"):
-        enter_forest(inventory)
-    elif(choice == "2"):
-        open_shop(inventory)
-    elif(choice == "3"):
-        enter_cave(inventory)
+
+        if(choice == "1"):
+            enter_forest(inventory)
+        elif(choice == "2"):
+            open_shop(inventory)
+        elif(choice == "3"):
+            enter_cave(inventory)
+        else:
+            break
 
 
 
 
 if __name__ == "__main__":
     enter_town(inventory)
+
     # Tee main.py:sta kylä, johon pääsee palaamaan kaupasta ja metsästä ja kylässä on mahdollisuus
     # tehdä uudestaan valinta seuraavasta toiminnosta
     # Tee lisäominaisuus, että voi mennä luolaan, mutta sinne mennäkseen tarvitsee kaupasta soihdun. 
