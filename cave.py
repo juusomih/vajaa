@@ -6,16 +6,16 @@ def enter_cave():
 
     choice = input("Choose path: ")
 
-    if choice == choice.lower():
+    if choice == "left":
         print("You encounter a giant spider and she eats you")
-    elif choice == choice.lower():
+    elif choice == "right":
         print("You find a chest with full of rubies")
-    elif choice == choice.lower():
+        print("You leave the cave")
+    elif choice == "middle":
         print("You get lost and die of thirst")
     else:
-        print("You leave the cave")
+        print("Try again")
 
-    print("You leave the cave")
 
 if __name__ == "__main__":
-    print(enter_cave)
+    enter_cave()
