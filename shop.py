@@ -18,7 +18,6 @@ def open_shop(inventory):
         print("You bought a torch")
     else:
         print("You didn't by anything")
-        enter_town(inventory)
 
         # Tee lisäominaisuus, että miekan osto tallentuu muuttujaan
         ## Tee ominaisuus, että voi ostaa soihdun
